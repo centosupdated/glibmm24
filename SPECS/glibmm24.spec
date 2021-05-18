@@ -6,7 +6,7 @@
 
 Name:           glibmm24
 Version:        2.56.0
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        C++ interface for the GLib library
 
 License:        LGPLv2+
@@ -87,6 +87,10 @@ find $RPM_BUILD_ROOT -type f -name "*.la" -exec rm -f {} ';'
 
 
 %changelog
+* Thu Oct 15 2020 Tomas Popela <tpopela@redhat.com> - 2.56.0-2
+- Rebuild for the annobin fixes
+- Resolves: rhbz#1704002
+
 * Mon Apr 02 2018 Kalev Lember <klember@redhat.com> - 2.56.0-1
 - Update to 2.56.0
 - Remove ldconfig scriptlets
